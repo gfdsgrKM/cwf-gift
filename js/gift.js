@@ -6,7 +6,7 @@
  */
 export const GIFT = {
   /** 对 TA 的称呼（中文）与英文写法 */
-  name: '亲爱的',
+  name: 'CWF',
   nameEn: 'YOU',
 
   /** 落款 */
